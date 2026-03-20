@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+*.egg-info/
+*.egg
+
+# local outputs/data artifacts
+data/raw/*
+!data/raw/.gitkeep
+data/index/*
+!data/index/.gitkeep
+outputs/*
+!outputs/.gitkeep
